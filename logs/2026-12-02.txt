@@ -1,0 +1,30 @@
+RISK EVENT REPORT - Wednesday, December 02, 2026 at 07:45 PM
+======================================================================
+
+⚡ Elevated Risk Window
+Risk Score: 55/100 (MODERATE)
+
+System Alerts:
+  🌧️ Weather instability signal
+  ⚡ Cardiovascular load indicator elevated
+
+Risk Factors:
+  • Barometric pressure drops (3 recent)
+  • Frequent HR spikes (69.0)
+  • 5 anomalous days in past 2 weeks
+
+Recent Trends (past 3 days):
+  ↑ readiness_score: +3.0
+  ↑ sleep_score: +1.0
+  ↓ temp_deviation: -0.1
+  ↑ pressure: +14.4
+
+Current Readings:
+  Readiness: 83/100
+  Temperature: -0.43°C
+  Pressure: 1025.6 hPa
+
+Past 30 Days: 5 likely risk-event days
+
+======================================================================
+Model trained on 295 days of data
