@@ -1,0 +1,29 @@
+RISK EVENT REPORT - Sunday, December 13, 2026 at 11:18 AM
+======================================================================
+
+✓ Risk Level Normal
+Risk Score: 35/100 (LOW)
+
+System Alerts:
+  🌧️ Weather instability signal
+  ⚡ Cardiovascular load indicator elevated
+
+Risk Factors:
+  • Barometric pressure drops (3 recent)
+  • Frequent HR spikes (34.0)
+
+Recent Trends (past 3 days):
+  ↓ readiness_score: -4.0
+  ↓ sleep_score: +0.0
+  ↑ temp_deviation: +0.4
+  ↑ pressure: +14.0
+
+Current Readings:
+  Readiness: 79/100
+  Temperature: +0.15°C
+  Pressure: 1025.2 hPa
+
+Past 30 Days: 4 likely risk-event days
+
+======================================================================
+Model trained on 294 days of data
