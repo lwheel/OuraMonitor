@@ -1,0 +1,32 @@
+RISK EVENT REPORT - Monday, December 28, 2026 at 04:23 AM
+======================================================================
+
+🚨 Critical Risk Window
+Risk Score: 85/100 (HIGH)
+
+System Alerts:
+  ⚠️ Thermal load indicator elevated
+  🌧️ Weather instability signal
+  ⚡ Cardiovascular load indicator elevated
+
+Risk Factors:
+  • Elevated temperature (+0.40°C)
+  • Barometric pressure drops (5 recent)
+  • Frequent HR spikes (191.0)
+  • 8 anomalous days in past 2 weeks
+
+Recent Trends (past 3 days):
+  ↓ readiness_score: +0.0
+  ↑ sleep_score: +4.0
+  ↑ temp_deviation: +0.1
+  ↑ pressure: +8.1
+
+Current Readings:
+  Readiness: 75/100
+  Temperature: +0.40°C
+  Pressure: 1024.5 hPa
+
+Past 30 Days: 5 likely risk-event days
+
+======================================================================
+Model trained on 294 days of data
