@@ -1,0 +1,30 @@
+RISK EVENT REPORT - Friday, January 01, 2027 at 05:00 AM
+======================================================================
+
+⚡ Elevated Risk Window
+Risk Score: 55/100 (MODERATE)
+
+System Alerts:
+  🌧️ Weather instability signal
+  ⚡ Cardiovascular load indicator elevated
+
+Risk Factors:
+  • Barometric pressure drops (4 recent)
+  • Frequent HR spikes (181.0)
+  • 7 anomalous days in past 2 weeks
+
+Recent Trends (past 3 days):
+  ↑ readiness_score: +7.0
+  ↓ sleep_score: +0.0
+  ↓ temp_deviation: -0.2
+  ↑ pressure: +14.5
+
+Current Readings:
+  Readiness: 84/100
+  Temperature: -0.11°C
+  Pressure: 1024.6 hPa
+
+Past 30 Days: 6 likely risk-event days
+
+======================================================================
+Model trained on 294 days of data
