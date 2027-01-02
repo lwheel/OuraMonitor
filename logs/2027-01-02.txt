@@ -1,0 +1,32 @@
+RISK EVENT REPORT - Saturday, January 02, 2027 at 04:34 AM
+======================================================================
+
+🚨 Critical Risk Window
+Risk Score: 100/100 (HIGH)
+
+System Alerts:
+  🌧️ Weather instability signal
+  ⚡ Cardiovascular load indicator elevated
+
+Risk Factors:
+  • Low readiness (50/100)
+  • Declining readiness trend
+  • Barometric pressure drops (3 recent)
+  • Frequent HR spikes (120.0)
+  • 8 anomalous days in past 2 weeks
+
+Recent Trends (past 3 days):
+  ↓ readiness_score: -35.0
+  ↓ sleep_score: -13.0
+  ↑ temp_deviation: +0.2
+  ↑ pressure: +5.6
+
+Current Readings:
+  Readiness: 50/100
+  Temperature: +0.26°C
+  Pressure: 1023.2 hPa
+
+Past 30 Days: 7 likely risk-event days
+
+======================================================================
+Model trained on 294 days of data
